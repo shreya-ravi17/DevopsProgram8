@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 17
+Main-Class: com.prgm8.prgm8.App
+Created-By: Maven Integration for Eclipse
+
